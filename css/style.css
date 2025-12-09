@@ -1,0 +1,43 @@
+body {
+    background-color: gray;
+    font-family: sans-serif;
+    margin: 0;
+}
+
+.flex-parent {
+    background-color: black;
+    /* command + / */
+    /* by default flex direction is row */
+    /* flex direction is the base of the other flexes - 
+    it matters if it's row or column */
+    display: flex;
+    height: 600px;
+    justify-content: center;
+    align-items: center;
+}
+
+.flex-child {
+    font-size: 48px;
+    height: 100px;
+    width: 100px;
+}
+
+#one {
+    background-color: #f0f0f0;
+    color: #707070;
+}
+
+#two {
+    background-color: #d0d0d0;
+    color: #505050;
+}
+
+#three {
+    background-color: #b0b0b0;
+    color: #303030;
+}
+
+#four {
+    background-color: #909090;
+    color: #101010;
+}
